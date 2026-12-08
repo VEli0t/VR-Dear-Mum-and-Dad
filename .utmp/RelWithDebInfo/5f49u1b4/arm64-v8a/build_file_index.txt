@@ -1,0 +1,2 @@
+C:\Users\eveyret7\VR Dear Mum and Dad\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Users\eveyret7\VR Dear Mum and Dad\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
